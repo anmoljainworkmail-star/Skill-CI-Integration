@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C \"c:\\\\Users\\\\anmol.jain\\\\Downloads\\\\AI Session\\\\Skill-CI Integration\" log --oneline -10)",
+      "Bash(git -C \"c:\\\\Users\\\\anmol.jain\\\\Downloads\\\\AI Session\\\\Skill-CI Integration\" status)",
+      "Bash(mkdir -p \"c:\\\\Users\\\\anmol.jain\\\\Downloads\\\\AI Session\\\\Skill-CI Integration\\\\.claude\\\\agents\" \"c:\\\\Users\\\\anmol.jain\\\\Downloads\\\\AI Session\\\\Skill-CI Integration\\\\scripts\" \"c:\\\\Users\\\\anmol.jain\\\\Downloads\\\\AI Session\\\\Skill-CI Integration\\\\.github\\\\workflows\")"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\anmol.jain\\Downloads\\AI Session\\Skill-CI Integration\\.claude"
+    ]
+  }
+}
