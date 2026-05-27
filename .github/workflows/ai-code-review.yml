@@ -21,9 +21,13 @@ jobs:
       - name: Install Claude Code CLI
         run: npm install -g @anthropic-ai/claude-code
 
+      - name: Restore Claude credentials
+        run: |
+          mkdir -p ~/.claude
+          echo '${{ secrets.CLAUDE_CREDENTIALS }}' > ~/.claude/.credentials.json
+
       - name: Run code-reviewer agent
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GITHUB_BASE_SHA: ${{ github.event.before }}
           GITHUB_HEAD_SHA: ${{ github.sha }}
         run: bash scripts/review.sh
